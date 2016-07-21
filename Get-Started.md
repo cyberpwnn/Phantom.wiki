@@ -28,8 +28,8 @@ public class ExamplePlugin extends PhantomPlugin
 When you define a class as Configurable, that object becomes "configurable". When you save or load a config, you pass in the configurable object, not the config object itself.
 
 Each instance of the object can have different configs so long as you change the getCodeName().
-See [Configurable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Configurable.html)
-See [DataCluster](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/DataCluster.html)
+* See [Configurable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Configurable.html)
+* See [DataCluster](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/DataCluster.html)
 
 ``` java
 package org.cyberpwn.phantom.construct.test;
