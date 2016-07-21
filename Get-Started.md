@@ -255,7 +255,7 @@ public class ExampleController extends Controller
 }
 ```
 
-# 5. Schedule your own damn tasks
+# 5. Schedule everything
 No one likes task id's, but everyone probobly has tried to cancel a task within a runnable.... ehem final single index array int... Not pretty. Lets fix that for good.
 * See [Task](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/Task.html)
 * See [TaskLater](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/TaskLater.html)
@@ -300,7 +300,7 @@ public class ExampleController extends Controller
 }
 ```
 
-# 6. Make those GUI's Snappy
+# 6. And Make those GUI's Snappy
 * See [PhantomWindow](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/gui/PhantomWindow.html)
 * See [PhantomElement](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/gui/PhantomElement.html)
 * See [PhantomDialog](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/gui/PhantomDialog.html)
