@@ -70,7 +70,7 @@ public class Example extends PhantomPlugin implements Configurable
 		config.set("example.path.to.string", "Some string value");
 		
 		//You can attach comments aswell
-		config.set("example.commented.double", 3.1211, "This is a comment.\nUsing line breaks work!");
+		config.set("example.commented.double", 3.1211, "This is a comment.");
 	}
 
 	@Override
