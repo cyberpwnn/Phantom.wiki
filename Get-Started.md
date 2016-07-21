@@ -91,3 +91,80 @@ public class Example extends PhantomPlugin implements Configurable
 	}
 }
 ```
+
+# 3. Field Configurations
+Instead of structuring the config, then reading them into duplicate values, simply tag your fields with config paths and comments! Everything else is handled via reflection.
+* See [Configurable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Configurable.html)
+* See [DataCluster](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/DataCluster.html)
+* See [Keyed](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Keyed.html)
+* See [Comment](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Comment.html)
+
+package org.cyberpwn.phantom.construct.test;
+
+import org.cyberpwn.phantom.clust.Comment;
+import org.cyberpwn.phantom.clust.Configurable;
+import org.cyberpwn.phantom.clust.DataCluster;
+import org.cyberpwn.phantom.clust.Keyed;
+import org.cyberpwn.phantom.construct.PhantomPlugin;
+
+//Implement Configurable. This object will now be configurable
+public class Example extends PhantomPlugin implements Configurable
+{
+	//Create a DataCluster to hold your config data
+	private DataCluster config;
+	
+	//Bind a config key to this value
+	//Field must be public non-static
+	@Keyed("path.to.value")
+	public String someExampleValue = "This will be the default value";
+	
+	@Comment("You can also comment here")
+	@Keyed("path.to.some-other-value")
+	public int someIntValue = 1337;
+	
+	public void enable()
+	{
+		//Lets create an empty cluster
+		config = new DataCluster();
+		
+		//Now lets load this configurable object in!
+		loadCluster(this);
+		
+		//Once that has happened, the fields we defined have 
+		//been modified from the file config.
+		//Consider yourself reflected.
+	}
+	
+	public void disable()
+	{
+		
+	}
+
+	@Override
+	public void onNewConfig()
+	{
+		//We dont need to put anything in here
+		//It is loaded from the fields
+	}
+
+	@Override
+	public void onReadConfig()
+	{
+		//We dont need anything in here
+		//The fields are modified directly
+	}
+
+	@Override
+	public DataCluster getConfiguration()
+	{
+		//You still need this
+		return config;
+	}
+
+	@Override
+	public String getCodeName()
+	{
+		//You still need this too
+		return "config";
+	}
+}
