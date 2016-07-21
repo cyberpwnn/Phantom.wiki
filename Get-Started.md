@@ -170,3 +170,87 @@ public class Example extends PhantomPlugin implements Configurable
 	}
 }
 ```
+
+# 4. Control the crap out of it
+* See [Ticked](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/construct/Ticked.html)
+* See [Controllable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/construct/Controllable.html)
+
+##### We have created a controller, lets start er' up
+``` java
+package org.cyberpwn.phantom.construct.test;
+
+import org.cyberpwn.phantom.construct.PhantomPlugin;
+
+public class ExamplePlugin extends PhantomPlugin
+{
+	//Lets create a controller
+	private ExampleController exampleController;
+	
+	public void enable()
+	{
+		//Lets initialize the controller
+		//We pass in "this" becasue we, as a phantom plugin are a controller
+		//All controllers requre a "parent controller"
+		this.exampleController = new ExampleController(this);
+		
+		//Bind this controller to the plugin.
+		//This means that this controller will enable
+		//And disable WITH the plugin
+		register(exampleController);
+		
+		//You dont have to register the controller,
+		//You just need to manually enable and disable and tick it yourself
+	}
+	
+	public void disable()
+	{
+		
+	}
+}
+```
+
+##### Now lets actually make the damn controller itself
+``` java
+package org.cyberpwn.phantom.construct.test;
+
+import org.cyberpwn.phantom.construct.Controllable;
+import org.cyberpwn.phantom.construct.Controller;
+import org.cyberpwn.phantom.construct.Ticked;
+
+//This will tick the onTick() method 1 time a second
+@Ticked(20)
+public class ExampleController extends Controller
+{
+	//To instantiate this controller, you need a parent
+	//A PhantomPlugin is a controller if you diddnt read the javadoc you dirty child
+	public ExampleController(Controllable parentController)
+	{
+		super(parentController);
+		
+		//This controller can do many wonders
+		getPlugin();
+		
+		//Did we mention you can add controllers to this controller?
+		//They are sub-controllers
+		register(null);
+	}
+	
+	@Override
+	public void onStart()
+	{
+		//Called when this controller is started
+	}
+	
+	@Override
+	public void onStop()
+	{
+		//Called when this controller is stopped
+	}
+	
+	@Override
+	public void onTick()
+	{
+		//Fired 1 time per second (because of our ticked annotation)
+	}
+}
+```
