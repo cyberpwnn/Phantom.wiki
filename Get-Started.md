@@ -1,7 +1,7 @@
 Bam! Get Started FASTER FASTER GO GO GO!
 
 ## 1. Create a Plugin class
-... You probobly need one of those
+[... You probobly need one of these](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/construct/PhantomPlugin.html)
 ``` java
 package org.cyberpwn.example.phantom;
 
