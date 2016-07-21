@@ -99,6 +99,7 @@ Instead of structuring the config, then reading them into duplicate values, simp
 * See [Keyed](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Keyed.html)
 * See [Comment](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/clust/Comment.html)
 
+``` java
 package org.cyberpwn.phantom.construct.test;
 
 import org.cyberpwn.phantom.clust.Comment;
@@ -168,3 +169,4 @@ public class Example extends PhantomPlugin implements Configurable
 		return "config";
 	}
 }
+```
