@@ -47,7 +47,7 @@ import org.cyberpwn.phantom.util.DMSRequirement;
 
 @DMSRequire(DMSRequirement.SQL)
 @Tabled("player_data") //This is the SQL Table to use for this data
-public class MySQLPlugin extends PhantomPlugin implements Configurable //We are configurable
+public class MySQLPlugin extends PhantomPlugin implements Configurable
 {
 	//Data Cluster as usual.
 	private DataCluster cc;
