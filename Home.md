@@ -10,4 +10,5 @@ More specifically, how to make your plugin and plugin objects configurable.
 
 # Scheduling
 Schedulers. Schedulers everywhere.
+* [Scheduled Tasks](Scheduled Tasks)
 * [Executive Iterators](Executive Iterators)
