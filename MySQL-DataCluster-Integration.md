@@ -27,7 +27,7 @@ public class MySQLPlugin extends PhantomPlugin
 }
 ```
 
-# 2. Make it Configurable, as usual, Then Spice it up
+# 2. Make it Configurable, then add salt.
 It is very simple what is going on here
 
 * Add the @Tabled annotation
