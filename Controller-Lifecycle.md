@@ -1,4 +1,5 @@
 The lifecycle of a controller is pretty simple. There are more things involved, but here is the general idea.
+
 ![](http://i.imgur.com/MHOagVO.png)
 
 # Starting
