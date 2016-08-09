@@ -3,7 +3,7 @@ Phantom can be configured to work with a database. This means you do not need to
 * DMS Enforcement (to enforce phantom to make sure the database is online)
 * Table Definition in configurable object
 
-# 1. Create the main plugin file with DMS ENFORCEMENT
+# 1. Create the main plugin file with DMS
 Lets create a basic plugin and ensure that it is connected to a database.
 * [See DMSRequire](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/util/DMSRequire.html)
 * [See DMSRequirment](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/util/DMSRequirment.html)
