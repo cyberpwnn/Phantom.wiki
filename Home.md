@@ -1,6 +1,12 @@
 Welcome to the Phantom wiki!
 * [Get Started](Get Started)
 
+# Controllers
+Controllers can control controllers which can control controllers
+[Controllable Plugin](Controllable Plugin)
+[Controllers](Controllers)
+[Ticked Controllers](Ticked Controllers)
+
 # Configuration
 More specifically, how to make your plugin and plugin objects configurable.
 * [Data Clusters](Data Clusters)
