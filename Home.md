@@ -3,6 +3,7 @@ Welcome to the Phantom wiki!
 
 # Controllers
 Controllers can control controllers which can control controllers
+* [Controller Lifecycle](Controller Lifecycle)
 * [Controllable Plugin](Controllable Plugin)
 * [Controllers](Controllers)
 * [Ticked Controllers](Ticked Controllers)
