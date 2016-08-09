@@ -4,4 +4,4 @@ Welcome to the Phantom wiki!
 
 # Configuration
 * [Configurable Objects](Configurable Objects)
-* [Configurable to MySQL](k)
+* [MySQL DataCluster Integration](MySQL DataCluster Integration)
