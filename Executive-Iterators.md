@@ -13,15 +13,15 @@ public class Example
 		//We also pass in a list of players,
 		//We then pass in a runnable to handle all the players
         GList<Player> players = Phantom.instance().onlinePlayers();
-		ExecutiveIterator<Player> it = new ExecutiveIterator<Player>(players, new ExecutiveRunnable<Player>()
+		ExecutiveIterator<Player> it = new ExecutiveIterator<Player>(players)
 		{
-			public void run()
+			public void onIterate(Player next)
 			{
-				Player p = next();
+				Player p = next;
 				
 				p.sendMessage("Message from an Executive");
 			}
-		});
+		};
 		
 		//You can also initialize it from a GList<Player>
 		Phantom.instance().onlinePlayers().iterator(new ExecutiveRunnable<Player>()
