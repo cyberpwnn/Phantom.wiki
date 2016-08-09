@@ -3,6 +3,6 @@ Welcome to the Phantom wiki!
 * [Executive Iterators](Executive Iterators)
 
 # Configuration
-* [Configurable Objects](Configurable Objects)
 * [Data Clusters](Data Clusters)
+* [Configurable Objects](Configurable Objects)
 * [MySQL DataCluster Integration](MySQL DataCluster Integration)
