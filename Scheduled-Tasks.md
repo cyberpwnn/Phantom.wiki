@@ -14,7 +14,6 @@ public class Example
 		//Schedule a repeating task.
 		new Task(0)
 		{
-			//This will fire 20 times a second
 			public void run()
 			{
 				//You can cancel it in here also
@@ -28,10 +27,9 @@ public class Example
 		//Schedule a delayed task.
 		new TaskLater(20)
 		{
-			// This will 1 second (20 ticks) into the future
 			public void run()
 			{
-				//Bam
+				//Bam (fires one second into the future)
 			}
 		};
 	}
