@@ -39,6 +39,12 @@ c.play(Bukkit.getPlayer("cyberpwn"));
 ```
 
 # Super Stacking (Usage Example)
+Lets make a really bad sound
+
+![](http://i.imgur.com/TOUsVvh.png)
+
+Now lets implement it
+
 ``` java
 //Create Some low sounds
 Audible explosion = new GSound(Sound.EXPLODE, 1f, 0.4f);		
