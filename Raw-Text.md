@@ -24,3 +24,12 @@ t.compile();
 //Send to player
 t.tellRawTo(Bukkit.getPlayer("cyberpwn"));
 ```
+
+# Using GText to handle colors and small elements
+``` java
+GText text = new GText();
+
+text.add(C.GREEN + "Green Element" + C.RED + " Added to a red one");
+text.addWithHover(C.RED + "these " + C.GREEN + "Elements", C.YELLOW + "Hover this");
+text.addWithHoverCommand(C.RED + "these " + C.GREEN + "Elements", C.YELLOW + "Hover this", "/do this");
+```
