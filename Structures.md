@@ -1,6 +1,8 @@
 You can make a structure which is an artifact, which can contain multiple artifacts. Since it is an artifact, you could place structures within structures.
 
 # Build a Piston Tree
+![](http://i.imgur.com/4OCj8ic.png)
+
 ``` java
 // Create a schematic
 Schematic pistonSchem = new Schematic(new Dimension(3, 3, 3));
