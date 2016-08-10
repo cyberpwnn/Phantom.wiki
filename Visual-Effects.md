@@ -18,6 +18,10 @@ effect.play(Bukkit.getPlayer("cyberpwn").getLocation());
 
 # Particle Manipulators
 Allows extra processing to use your effect. Lets make a line with our effect above
+
+![](http://i.imgur.com/rZUSOUi.png)
+
+Lets make it
 ``` java
 //Our old effect
 VisualEffect effect = new PhantomEffect()
