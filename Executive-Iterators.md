@@ -52,6 +52,8 @@ Now, we can take an executiveIterator and run it through a special task. This ta
 * See [ExecutiveRunnable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/ExecutiveRunnable.html)
 * See [ExecutiveTask](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/ExecutiveTask.html)
 
+![](http://i.imgur.com/jZdbPlo.png)
+
 ``` java
 package org.cyberpwn.phantom.construct.test;
 
