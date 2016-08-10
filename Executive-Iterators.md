@@ -3,6 +3,8 @@ Executive Iterators allow you to run a normal iterator, but attach a runnable to
 * See [ExecutiveIterator](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/ExecutiveIterator.html)
 * See [ExecutiveRunnable](http://cyberpwn.org/docs/phantom/org/cyberpwn/phantom/sync/ExecutiveRunnable.html)
 
+![](http://i.imgur.com/sCUvZi2.png)
+
 ###### Here is a basic Executive Iterator
 ``` java
 public class Example
