@@ -21,3 +21,5 @@ piston.move(Bukkit.getPlayer("Puretie").getLocation());
 //Remove it from the world restoring old blocks in place
 piston.clear();
 ```
+
+You can even have multiple artifacts from the same schematic. All in different locations
