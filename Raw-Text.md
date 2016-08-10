@@ -25,7 +25,7 @@ t.compile();
 t.tellRawTo(Bukkit.getPlayer("cyberpwn"));
 ```
 
-# Using GText to handle colors and small elements
+# Using GText to handle elements
 ``` java
 GText text = new GText();
 
