@@ -25,7 +25,6 @@ Modular schematics and world processing
 * [Schematics](Schematics)
 * [Artifacts](Artifacts)
 * [Structures](Structures)
-* [Distortions](Distortions)
 
 # Physics
 Physics and gravity!
