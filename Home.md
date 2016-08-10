@@ -31,12 +31,6 @@ Physics and gravity!
 * [Physical Objects](Physical Objects)
 * [Physical Simulations](Physical Simulations)
 
-# Utilities
-Utilities are useful
-* [NMSX](NMSX)
-* [World Util](World Util)
-* [Formatting](Formatting)
-
 # Scheduling
 Schedulers. Schedulers everywhere.
 * [Scheduled Tasks](Scheduled Tasks)
