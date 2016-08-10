@@ -15,6 +15,19 @@ More specifically, how to make your plugin and plugin objects configurable.
 * [Configurable Fields in Objects](Configurable Fields in Objects)
 * [MySQL DataCluster Integration](MySQL DataCluster Integration)
 
+# Effects
+* [Audio Effects](Audio Effects)
+* [Visual Effects](Visual Effects)
+
+# Physics
+* [Physical Objects](Physical Objects)
+* [Physical Simulations](Physical Simulations)
+
+# Utilities
+* [NMSX](NMSX)
+* [World Util](World Util)
+* [Formatting](Formatting)
+
 # Scheduling
 Schedulers. Schedulers everywhere.
 * [Scheduled Tasks](Scheduled Tasks)
