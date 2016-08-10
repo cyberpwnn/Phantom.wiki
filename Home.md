@@ -16,14 +16,24 @@ More specifically, how to make your plugin and plugin objects configurable.
 * [MySQL DataCluster Integration](MySQL DataCluster Integration)
 
 # Effects
+Visual and audible effects modular.
 * [Audio Effects](Audio Effects)
 * [Visual Effects](Visual Effects)
 
+# World Structuring
+Modular schematics and world processing
+* [Schematics](Schematics)
+* [Artifacts](Artifacts)
+* [Structures](Structures)
+* [Distortions](Distortions)
+
 # Physics
+Physics and gravity!
 * [Physical Objects](Physical Objects)
 * [Physical Simulations](Physical Simulations)
 
 # Utilities
+Utilities are useful
 * [NMSX](NMSX)
 * [World Util](World Util)
 * [Formatting](Formatting)
