@@ -59,7 +59,7 @@ Orb o2 = new Orb(Location l);
 
 //Move them
 o1.influenceForce(new Vector(1, 4, 5));
-o2.influenceForce(new Vector( -1, -4, -5));
+o2.influenceForce(new Vector(-1, -4, -5));
 
 //Influence Gravity
 o1.influenceGravity(o2);
