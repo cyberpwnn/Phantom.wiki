@@ -1,5 +1,4 @@
 Welcome to the Phantom wiki!
-* [Get Started](Get Started)
 
 # Controllers
 Controllers can control controllers which can control controllers
