@@ -16,6 +16,7 @@ More specifically, how to make your plugin and plugin objects configurable.
 * [MySQL DataCluster Integration](MySQL DataCluster Integration)
 
 # Data Handling
+Handling multiple configurable objects by caching. Typically for playerdata.
 * [Using the DataHandler](Using the DataHandler)
 
 # Effects
