@@ -15,6 +15,9 @@ More specifically, how to make your plugin and plugin objects configurable.
 * [Configurable Fields in Objects](Configurable Fields in Objects)
 * [MySQL DataCluster Integration](MySQL DataCluster Integration)
 
+# Data Handling
+* [Using the DataHandler](Using the DataHandler)
+
 # Effects
 Visual and audible effects modular.
 * [Audio Effects](Audio Effects)
